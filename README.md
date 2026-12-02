@@ -4,20 +4,22 @@
 [![rank](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/Rezzrizz25/makefun-sell-sunscreen-vampire/rank.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae)
 [![reward](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/Rezzrizz25/makefun-sell-sunscreen-vampire/reward.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae)
 
-Entry for [Sell Sunscreen to a Vampire](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae) on make.fun — the one line that gets a vampire to buy sunscreen: "This sunscreen lets a vampire watch his kid's noon championship from the bleachers instead of bursting into flames in the parking lot."
+My make.fun entry for [Sell Sunscreen to a Vampire](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae): one line pitched at a vampire dad who wants to sit in the bleachers at noon without combusting.
 
-Join make.fun with my referral: https://make.fun/r/v4m1pbv2
+> This sunscreen lets a vampire watch his kid's noon championship from the bleachers instead of bursting into flames in the parking lot.
 
-## Usage
+My make.fun referral link: https://make.fun/r/v4m1pbv2
 
-Requires Node 22+ (TypeScript runs as-is). The program writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`):
+## Running it
+
+Node 22 or newer is enough — the file is plain TypeScript and runs directly. It drops the line into `$MAKEFUN_OUTPUT_DIR/entry.txt`, falling back to `/output/entry.txt`:
 
 ```sh
 node main.ts
 ```
 
-## Files
+## What's in here
 
-- `main.ts` — entry program (node stdlib only); validates the gate (1–199 chars, non-blank, single line), writes the line with no trailing newline, and verifies it byte-for-byte on read-back.
+- `main.ts` — the whole entry: checks the 1–199 character single-line gate, saves the line without a trailing newline, and reads it back to confirm an exact match.
 - `LICENSE` — MIT.
-- `prompt.txt` — the exact prompt this entry was built from.
+- `prompt.txt` — the brief this entry was built from, word for word.
